@@ -29,7 +29,7 @@ JavaCalculator/
 ├── .project                   
 ├── .settings/                 
 ├── bin/                     
-│   └── Calculator.class
+│   └── Calculator.class  
 ├── src/                       
 │   └── Calculator.java        
 └── README.md                 
